@@ -14,10 +14,10 @@ Se comparan correctiva, preventiva por tablas, basada en condición y predictiva
 - FluidSIM: circuito eléctrico de mando — contactores de marcha, cadena de seguridad, contacto de puerta, motor DC del operador de puertas.
 
 ## D-04 · 2026-12-03 · Versiones de software
-CODESYS V3.5 SP9 Patch 1 y FluidSIM, ambos con licencia declarada por la autora.
+CODESYS V3.5 SP9 Patch 1 y FluidSIM, ambos con licencia declarada por la autora. La versión final del proyecto usa FluidSIM 6 en el equipo con licencias del laboratorio.
 
 ## D-05 · 2026-12-03 · Arquitectura de comunicación (difiere de la preferida en la guía §4.1)
-FluidSIM solo ofrece cliente OPC DA (o DDE), no OPC UA. Por tanto CODESYS actúa como nodo central:
+FluidSIM se enlaza como cliente OPC DA (o DDE). Por tanto CODESYS actúa como nodo central:
 
 ```
 FluidSIM ⇄ (OPC DA, servidor CODESYS) ⇄ CODESYS SP9 ⇄ (OPC UA o OPC DA, por verificar) ⇄ Python
