@@ -1,4 +1,4 @@
-# CosimulacionAsensor
+# TesisCosimulacionAscensores
 
 Trabajo de grado — Diplomado en Automatización Industrial.
 Supervisión no invasiva para mantenimiento predictivo de un ascensor residencial (conjuntos de tracción y puertas) mediante cosimulación Python – CODESYS – FluidSIM.

@@ -5,7 +5,7 @@
   * `data\originales\Lenze-GD.zip.part` (archivo grande);
   * `results\ipconfig.txt` y `results\direccion_hmi_celular.txt` (datos de red);
   * el video B31 sin editar (muestra una ventana ajena a la prueba).
-* **GitHub:** `juditharias-sh/CosimulacionAsensor`.
+* **GitHub:** `juditharias-sh/TesisCosimulacionAscensores`.
   * Rama de trabajo: `desarrollo`.
   * Rama principal: `main`, que se actualiza desde `desarrollo` mediante una solicitud de integración (*pull request*).
 * **Proyecto del PLC:** `codesys\B25_integracion.project`. Está cargado en el runtime con aplicación de inicio, así que arranca solo al dar Start al PLC.
